@@ -31,3 +31,5 @@ tools/gen_logo.py, tools/make_exe.py (membuat hello.exe & panen.exe PE32 tanpa c
 ## Tanpa Linux? (build ISO otomatis)
 - **GitHub Actions:** upload folder ini ke repo GitHub -> tab Actions -> "Build My Sawit OS ISO" -> Run workflow -> download `MySawitOS-v1.0-iso` (isinya MySawitOS-v1.0.iso).
 - **Docker:** `./build-docker.sh`
+
+### Sistem operasi ini sudah tidak layak digunakan
