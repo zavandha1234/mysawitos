@@ -33,3 +33,4 @@ tools/gen_logo.py, tools/make_exe.py (membuat hello.exe & panen.exe PE32 tanpa c
 - **Docker:** `./build-docker.sh`
 
 ### Sistem operasi ini sudah tidak layak digunakan
+ada v2.0 tapi Ilegal gua enggak akan sebarkan kalau mau buat sendiri aja sono
